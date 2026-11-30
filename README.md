@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Akinronbi Oluwapelumi AKA Bisshy!
+# 👋 Hey, I'm Akinronbi Oluwapelumi (Bisshy)!
 
 ### Frontend Developer | Building Web Applications | Growing into Full-Stack Development
 
@@ -29,6 +29,7 @@ I believe the best way to grow as a developer is to build, break things, solve p
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS" />
 </p>
@@ -48,6 +49,7 @@ I believe the best way to grow as a developer is to build, break things, solve p
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
 </p>
 
 ### 🧰 Tools & Workflow
@@ -104,7 +106,7 @@ I'm actively improving my skills through structured learning and hands-on develo
 - 🎨 **SCSS** — Variables, nesting, modular styling, reusable patterns and maintainable stylesheets.
 - 🟩 **Node.js & Express.js** — REST APIs, middleware, request validation, error handling and backend architecture.
 - 🍃 **MongoDB & Mongoose** — Database integration, schemas, data validation and CRUD operations.
-- 🅰️ **Angular** — Preparing to build structured, scalable frontend applications.
+- 🅰️ **Angular** — Building knowledge of structured, scalable frontend applications.
 - ♿ **Web Accessibility** — Keyboard navigation, accessible tabs, ARIA attributes and semantic HTML.
 - 📱 **Mobile Development** — Strengthening my understanding of Ionic, Capacitor and native mobile functionality.
 
